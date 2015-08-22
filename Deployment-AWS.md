@@ -3,4 +3,46 @@ This wiki page explains how to deploy DropwizardAuthJwtExample to an amazon ec2 
 - create a new ec2 instance with `Ubuntu Server 14.04 LTS (HVM), SSD Volume Type - ami-5189a661`
 - after the instance was created, select its security group. Go to actions / `Edit inbound rules`. Add a new `Custom TCP Rule` with Port Range set to 8080. Source should be kept at `anywhere`.  
 
-SSH to your instance. Instructions for `putty` can be found [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html?console_help=true).
+SSH to your instance with `ubuntu@public_dns_name`. Instructions for `putty` can be found [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html?console_help=true).
+
+Type `sudo su` to change to sudo mode.  
+
+Install `git` via
+```
+apt-get install git
+```
+
+Install `gradle` via
+```
+add-apt-repository ppa:cwchien/gradle
+apt-get update
+apt-get install gradle
+```
+
+Install `java 8` via
+```
+echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee /etc/apt/sources.list.d/webupd8team-java.list
+echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list
+apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886
+apt-get update
+apt-get install oracle-java8-installer
+apt-get install oracle-java8-set-default
+```
+
+Install `MariaDb` via (please remember the root password you set during install)
+```
+apt-get install software-properties-common
+apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xcbcb082a1bb943db
+add-apt-repository 'deb http://mirror.jmu.edu/pub/mariadb/repo/5.5/ubuntu trusty main'
+apt-get update
+apt-get install mariadb-server
+``` 
+
+Next, create directory dropwizard and clone the repository:
+```
+cd /
+mkdir dropwizard
+cd dropwizard
+sudo git clone https://github.com/Wilmersdorf/DropwizardAuthJwtExample.git
+cd DropwizardAuthJwtExample
+```
