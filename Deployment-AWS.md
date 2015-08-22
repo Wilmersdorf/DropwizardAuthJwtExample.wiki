@@ -2,6 +2,7 @@ This wiki page explains how to deploy DropwizardAuthJwtExample to an amazon ec2 
 - Select your location, for example Frankfurt.
 - Create a new ec2 instance with `Ubuntu Server 14.04 LTS (HVM), SSD Volume Type - ami-5189a661`
 - After the instance was created, select its security group. Go to `Actions` / `Edit inbound rules`. Add a new `Custom TCP Rule` with `Port Range` set to `8080`. `Source` should be kept at `anywhere`.  
+`SSH` with port `22` and `Source` `anywhere` needs to be kept unchanged.
 
 SSH to your instance with `ubuntu@public_dns_name`. Instructions for `putty` can be found [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html?console_help=true).
 
