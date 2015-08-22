@@ -46,3 +46,33 @@ cd dropwizard
 sudo git clone https://github.com/Wilmersdorf/DropwizardAuthJwtExample.git
 cd DropwizardAuthJwtExample
 ```
+
+Next, create database daedb and fill it with seed data:
+```
+mysql -u root -p
+create database daedb;
+exit;
+cd etc/mariadb
+mysql -u root -p daedb<mariadb_delete_init_add_admin.sql
+```
+
+Go back to the main folder of our project and change the database password in the dae.yml:
+```
+cd /dropwizard/DropwizardAuthJwtExample
+vi dae.yml
+```
+
+Start MariaDb:
+```
+service mysql start
+```
+
+Build the project:
+```
+gradle clean shadow
+```
+
+Start the project:
+```
+sudo java -Dfile.encoding=UTF-8 -jar build/libs/DropwizardAuthJwtExample-all.jar server dae.yml
+```
