@@ -78,7 +78,8 @@ Start the project:
 sudo java -Dfile.encoding=UTF-8 -jar build/libs/DropwizardAuthJwtExample-all.jar server dae.yml
 ```
 
-Download the example android ab from [here](https://github.com/Wilmersdorf/DropwizardAuthJwtExampleApp). Change the url in the login screen to your amazon `Public DNS`, it shoud look something like 
+Download the example android app from [here](https://github.com/Wilmersdorf/DropwizardAuthJwtExampleApp). Change the url in the login screen to your amazon `Public DNS`, it shoud look something like 
 ```
 hhtp://ec2-xxx-xxx-xxx-xxx.xxx.compute.amazonaws.com
 ```
+The admin user is `admin@test.io` and its pw is `adminpw`.
