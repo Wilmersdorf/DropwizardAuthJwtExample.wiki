@@ -38,7 +38,7 @@ apt-get update
 apt-get install mariadb-server
 ``` 
 
-Next, create directory dropwizard and clone the repository:
+Next, create directory `dropwizard` and clone the repository:
 ```
 cd /
 mkdir dropwizard
@@ -47,7 +47,7 @@ git clone https://github.com/Wilmersdorf/DropwizardAuthJwtExample.git
 cd DropwizardAuthJwtExample
 ```
 
-Next, create database daedb and fill it with seed data:
+Next, create database `daedb` and fill it with seed data:
 ```
 mysql -u root -p
 create database daedb;
