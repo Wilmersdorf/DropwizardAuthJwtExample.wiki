@@ -83,3 +83,8 @@ Download the example android app from [here](https://github.com/Wilmersdorf/Drop
 hhtp://ec2-xxx-xxx-xxx-xxx.xxx.compute.amazonaws.com
 ```
 The admin user is `admin@test.io` and its pw is `adminpw`.
+
+Note: The integration and unit tests can be run with
+```
+gradle test --rerun-tasks
+```
