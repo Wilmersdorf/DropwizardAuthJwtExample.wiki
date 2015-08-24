@@ -1,4 +1,4 @@
-This wiki page explains how to deploy DropwizardAuthJwtExample to a linux-based amazon ec2 instance. In a production environment, the `jwtSignatureSecret` and database credentials in `dae.yml` need to be changed. `jwtSignatureSecret` is used to sign the auth tokens and must be 512 bits or larger for HS512. If `jwtSignatureSecret` is changed, then also the seed admin user in [mariadb_delete_init_add_admin.sql](https://github.com/Wilmersdorf/DropwizardAuthJwtExample/tree/master/etc/mariadb) needs to be changed.
+This wiki page explains how to deploy DropwizardAuthJwtExample to a linux-based amazon ec2 instance. In a production environment, the `jwtSignatureSecret` and database credentials in `dae.yml` need to be changed. `jwtSignatureSecret` is used to sign the auth tokens and must be 512 bits or larger for HS512.
 
 To get started, log into the AWS console.
 - Select your location, for example Frankfurt.
@@ -64,7 +64,6 @@ Go back to the main folder of our project and change the database password in th
 cd /dropwizard/DropwizardAuthJwtExample
 vi dae.yml
 ```
-For test purposes, do not change `jwtSignatureSecret` in `dae.yml`, because otherwise the seed admin user will not work.
 
 Start MariaDb:
 ```
