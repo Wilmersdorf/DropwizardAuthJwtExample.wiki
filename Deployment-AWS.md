@@ -1,4 +1,4 @@
-This wiki page explains how to deploy DropwizardAuthJwtExample to an amazon ec2 instance. Similar instructions apply for any linux system. To keep this example short, we work with the standard ubuntu user on our instance, and the root user in mariadb.    
+This wiki page explains how to deploy DropwizardAuthJwtExample to an amazon ec2 instance. Similar instructions apply for any linux system. In a production environment, the `jwtSignatureSecret` and database credentials in `dae.yml` need to be changed.
 - Select your location, for example Frankfurt.
 - Create a new ec2 instance with `Ubuntu Server 14.04 LTS (HVM), SSD Volume Type - ami-5189a661`
 - After the instance was created, select its security group. Go to `Actions` / `Edit inbound rules`. Add a new `Custom TCP Rule` with `Port Range` set to `8080`. `Source` should be kept at `anywhere`.  
