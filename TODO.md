@@ -1,0 +1,3 @@
+- The application should not start if the `jwtSignatureSecret` key in `dae.yml` is too short (right now, in this case the application only throws errors if one actually tries to login).
+- More unit tests need to be added.
+- More comments need to be added in the .java files.
