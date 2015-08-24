@@ -2,3 +2,4 @@
 - More unit tests need to be added.
 - More comments need to be added in the .java files.
 - Add meaningful health checks.
+- Investigate Docker deployment.
