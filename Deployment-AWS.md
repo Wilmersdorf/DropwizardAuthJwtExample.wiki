@@ -1,4 +1,6 @@
-This wiki page explains how to deploy DropwizardAuthJwtExample to a linux-based amazon ec2 instance. In a production environment, the `jwtSignatureSecret` and database credentials in `dae.yml` need to be changed. `jwtSignatureSecret` is used to sign the auth tokens and must be 512 bits or larger for HS512.
+This wiki page explains how to deploy DropwizardAuthJwtExample to a linux-based amazon ec2 instance. In a production environment, the `jwtSignatureSecret` and database credentials in `dae.yml` need to be changed. `jwtSignatureSecret` is used to sign the auth tokens and must be 512 bits or larger for HS512.  
+
+To get started, log into the AWS console.
 - Select your location, for example Frankfurt.
 - Create a new ec2 instance with `Ubuntu Server 14.04 LTS (HVM), SSD Volume Type - ami-5189a661`
 - After the instance was created, select its security group. Go to `Actions` / `Edit inbound rules`. Add a new `Custom TCP Rule` with `Port Range` set to `8080`. `Source` should be kept at `anywhere`.  
