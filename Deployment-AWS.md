@@ -32,14 +32,7 @@ apt-get install oracle-java8-installer
 apt-get install oracle-java8-set-default
 ```
 
-Install `MariaDb` via (please remember the root password you set during install)
-```
-apt-get install software-properties-common
-apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xcbcb082a1bb943db
-add-apt-repository 'deb http://mirror.jmu.edu/pub/mariadb/repo/5.5/ubuntu trusty main'
-apt-get update
-apt-get install mariadb-server
-``` 
+Install [MariaDb](https://downloads.mariadb.org/mariadb/repositories/#mirror=nucleus&distro=Ubuntu&distro_release=trusty--ubuntu_trusty&version=10.1) (please remember the root password you set during install)
 
 Next, create directory `dropwizard` and clone the repository:
 ```
