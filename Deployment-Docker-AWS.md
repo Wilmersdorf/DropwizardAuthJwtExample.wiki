@@ -6,8 +6,22 @@ Then, create a public repository username/dropwizard-auth-jwt-example on [Docker
 
 Clone [this](https://github.com/Wilmersdorf/DropwizardAuthJwtExample.git) repository with git on your local machine.
 
-Open the windows command line, navigate to the main folder DropwizardAuthJwtExample, and build the fat jar with [gradle](gradle.org).
+Open the windows command line, navigate to the main folder DropwizardAuthJwtExample, and build the fat jar with [gradle](gradle.org):
 ```
 gradle clean shadowJar
 ```
+
+Next, open the Docker Terminal and build the Docker image with the following command:
+```
+docker build -t dropwizard-auth-jwt-example .
+```
+To see its `id`, type
+```
+docker images
+```
+To upload the image to Docker Hub, we need to tag it first:
+```
+docker tag `id`
+```
+
 
