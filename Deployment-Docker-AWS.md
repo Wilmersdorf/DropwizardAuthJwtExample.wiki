@@ -21,7 +21,14 @@ docker images
 ```
 To upload the image to Docker Hub, we need to tag it first:
 ```
-docker tag `id`
+docker tag [image-id] username/dropwizard-auth-jwt-example:latest
 ```
-
+Login to docker hub:
+```
+docker login --username=yourhubusername --email=youremail@company.com
+```
+Finally, upload the image:
+```
+docker push username/dropwizard-auth-jwt-example
+```
 
