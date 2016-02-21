@@ -41,7 +41,7 @@ hhtp://xxx.eu-central-1.elasticbeanstalk.com
 ```
 The admin user is admin@test.io and its pw is adminpw.
 
-Note1: The integration and unit tests can be run locally with
+Note: The integration and unit tests can be run locally with
 ```
 gradle test --rerun-tasks
 ```
