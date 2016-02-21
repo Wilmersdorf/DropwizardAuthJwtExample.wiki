@@ -1,4 +1,4 @@
-This wiki page explains how to deploy to AWS Elastic Beanstalk with docker.
+This wiki page explains how to deploy to AWS Elastic Beanstalk with docker without using environment variables and without storing credentials in S3.
 
 First, clone [this](https://github.com/Wilmersdorf/DropwizardAuthJwtExample.git) repository with git on your local machine.
 
