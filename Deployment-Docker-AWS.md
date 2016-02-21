@@ -2,7 +2,7 @@ This wiki page explains how to deploy to AWS Elastic Beanstalk with docker.
 
 First, clone [this](https://github.com/Wilmersdorf/DropwizardAuthJwtExample.git) repository with git on your local machine.
 
-Next, create a new hosted MariaDB instance with AWS RDS and fill it with seed data from `etc/mariadb/mariadb_delete_init_add_admin.sql`.
+Next, create a new AWS RDS MariaDB instance with database `daedb`. Fill it with seed data from `etc/mariadb/mariadb_delete_init_add_admin.sql`.
 
 Change the `jwtSignatureSecret` in `daedocker.yml` to a new value that is at least 512bits or larger. Also, add user and password of the AWS RDS MariaDB instance to `daedocker.yml`. 
 
