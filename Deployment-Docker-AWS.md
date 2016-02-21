@@ -28,7 +28,7 @@ Finally, upload the image:
 docker push username/dropwizard-auth-jwt-example
 ```
 The image can be deployed with the following steps:
-- Change the username in `aws/Dockerrun.aws` to your Docker Hub username. Zip the file `aws/Dockerrun.aws` as `docker.zip`.
+- Change the username in `aws/Dockerrun.aws` to your Docker Hub username. Zip the file `Dockerrun.aws` as `docker.zip`.
 - Create a new Elastic Beanstalk Web Server Environment.
 - As `Predefined configuration` choose `Docker`, and as `Environment type` pick `Load balancing, auto scaling`.
 - As `source` upload the previously created `docker.zip`.
