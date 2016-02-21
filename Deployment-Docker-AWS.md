@@ -27,6 +27,11 @@ Finally, upload the image:
 ```
 docker push username/dropwizard-auth-jwt-example
 ```
-Change the username in `aws/Dockerrun.aws` to your Docker Hub username. Zip the file `aws/Dockerrun.aws` as `docker.zip`.
-Create a new Elastic Beanstalk Web Server Environment. As `Predefined configuration` choose `Docker`, and as `Environment type` pick `Load balancing, auto scaling`. As source upload the previously created `docker.zip`. Start the application. 
-Once the application is started, look up the Group ID of its security group in the EC2 Dashboard. Go back to the RDS Dashboard, and add this Group ID to the Security Group of the MariaDB as a new Inbound Rule. It should look something like this (`type`: `MYSQL/Aurora`, `Protocol`: `TCP`, `Port Range`: `3306`, `Source`: `aa-bbbbbbbb (awseb-x-x-x-AWSEBSecurityGroup-x)`
+The image can be deployed with the following steps:
+- Change the username in `aws/Dockerrun.aws` to your Docker Hub username. Zip the file `aws/Dockerrun.aws` as `docker.zip`.
+- Create a new Elastic Beanstalk Web Server Environment.
+- As `Predefined configuration` choose `Docker`, and as `Environment type` pick `Load balancing, auto scaling`.
+- As `source` upload the previously created `docker.zip`.
+- Start the application. 
+- Once the application is started, look up the Group ID of its security group in the EC2 Dashboard. Go back to the RDS Dashboard, and add this Group ID to the Security Group of the MariaDB as a new Inbound Rule. It should look something like this (`type`: `MYSQL/Aurora`, `Protocol`: `TCP`, `Port Range`: `3306`, `Source`: `aa-bbbbbbbb (awseb-x-x-x-AWSEBSecurityGroup-x)`
+- After adding the new inbound rule, a redeployment of the Elastic Beanstalk might be necessary.
