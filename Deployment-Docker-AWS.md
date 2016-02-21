@@ -4,7 +4,7 @@ First, clone [this](https://github.com/Wilmersdorf/DropwizardAuthJwtExample.git)
 
 Next, create a new AWS RDS MariaDB instance with database `daedb`. Fill it with seed data from `etc/mariadb/mariadb_delete_init_add_admin.sql`.
 
-Change the `jwtSignatureSecret` in `daedocker.yml` to a new value that is at least 512bits or larger. Also, add user and password of the AWS RDS MariaDB instance to `daedocker.yml`. 
+Change the `jwtSignatureSecret` in `daedocker.yml` to a new value that is at least 512bits or larger. Also, add `url`, `user` and `password` of the AWS RDS MariaDB instance to `daedocker.yml`. 
 
 Download and install the [Docker Toolbox](https://www.docker.com/products/docker-toolbox).
 
