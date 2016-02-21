@@ -10,7 +10,7 @@ Download and install the [Docker Toolbox](https://www.docker.com/products/docker
 
 Then, create a public repository username/dropwizard-auth-jwt-example on [Docker Hub](https://hub.docker.com/).
 
-Open the windows command line, navigate to the main folder DropwizardAuthJwtExample, and build the fat jar with [gradle](gradle.org):
+Open the command line, navigate to the main folder DropwizardAuthJwtExample, and build the fat jar with [gradle](gradle.org):
 ```
 gradle clean shadowJar
 ```
